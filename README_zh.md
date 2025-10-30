@@ -1,4 +1,8 @@
-# vLLM Auto-Tune 中文文档
+# vLLM Auto-Tune
+
+> 🌐 [English](README.md) | [中文](README_zh.md)
+
+vLLM 服务器参数自动调优工具 - 自动寻找最优的 `max-num-seqs` 和 `max-num-batched-tokens` 配置以最大化吞吐量。
 
 vLLM 服务器参数自动调优工具 - 自动寻找最优的 `max-num-seqs` 和 `max-num-batched-tokens` 配置以最大化吞吐量。
 
